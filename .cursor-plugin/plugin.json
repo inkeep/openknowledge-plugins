@@ -1,0 +1,13 @@
+{
+  "name": "openknowledge",
+  "description": "Shared knowledge bases your team and AI agents read and edit together: pages, docs, code, diagrams and files, with version history and comments.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Inkeep"
+  },
+  "homepage": "https://openknowledge.ai",
+  "repository": "https://github.com/inkeep/openknowledge-plugins",
+  "license": "MIT",
+  "keywords": ["openknowledge", "knowledge-base", "docs", "notes", "specs", "mcp", "team"],
+  "logo": "assets/logo.png"
+}

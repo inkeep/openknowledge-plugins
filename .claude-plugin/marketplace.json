@@ -1,0 +1,26 @@
+{
+  "name": "openknowledge-plugins",
+  "owner": {
+    "name": "Inkeep",
+    "url": "https://github.com/inkeep"
+  },
+  "metadata": {
+    "description": "OpenKnowledge plugins and Agent Skills."
+  },
+  "plugins": [
+    {
+      "name": "openknowledge",
+      "description": "Routes an agent to your OpenKnowledge brains to find, read and record team knowledge.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/openknowledge"]
+    },
+    {
+      "name": "write-skill",
+      "description": "Author a well-triggered SKILL.md for OpenKnowledge or your editors.",
+      "source": "./plugins/openknowledge-write-skill",
+      "strict": false,
+      "skills": ["./skills/openknowledge-write-skill"]
+    }
+  ]
+}
