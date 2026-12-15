@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "openknowledge",
+  "displayName": "OpenKnowledge",
+  "version": "0.1.0",
+  "description": "Shared knowledge bases your team and AI agents read and edit together: pages, docs, code, diagrams and files, with version history and comments.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "List the OpenKnowledge knowledge bases I can access",
+    "Search our OpenKnowledge knowledge base for what we decided about authentication",
+    "Write up what we just figured out as a page in our OpenKnowledge knowledge base"
+  ],
+  "author": {
+    "name": "Inkeep",
+    "url": "https://openknowledge.ai"
+  },
+  "homepage": "https://openknowledge.ai",
+  "license": "MIT",
+  "keywords": ["openknowledge", "knowledge-base", "docs", "notes", "specs", "mcp", "team"]
+}

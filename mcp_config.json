@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "cloud": {
+      "serverUrl": "https://app.openknowledge.com/mcp"
+    }
+  }
+}
