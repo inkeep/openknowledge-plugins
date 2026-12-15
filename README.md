@@ -93,4 +93,4 @@ For a folder that lives only on your computer, use the V1 CLI or a local MCP con
 
 ## Links
 
-[Website](https://openknowledge.ai) · [Support](https://github.com/inkeep/open-knowledge/issues) · [Privacy Policy](https://openknowledge.ai/legal/privacy-policy)
+[Website](https://openknowledge.ai) · [Support](https://github.com/inkeep/openknowledge/issues) · [Privacy Policy](https://openknowledge.ai/legal/privacy-policy)
