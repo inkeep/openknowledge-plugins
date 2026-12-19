@@ -12,9 +12,9 @@
   ],
   "author": {
     "name": "Inkeep",
-    "url": "https://openknowledge.ai"
+    "url": "https://openknowledge.com"
   },
-  "homepage": "https://openknowledge.ai",
+  "homepage": "https://openknowledge.com",
   "license": "MIT",
   "keywords": ["openknowledge", "knowledge-base", "docs", "notes", "specs", "mcp", "team"]
 }
