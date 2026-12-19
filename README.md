@@ -17,7 +17,7 @@ Through those plugins, every change the agent makes to pages and files is saved 
 
 ## Claude Code
 
-The Claude Code plugin adds only the `openknowledge` discovery skill. It needs the V1 `openknowledge` CLI or a compatible OpenKnowledge MCP connection.
+The Claude Code plugin adds only the `openknowledge` discovery skill. It needs the `openknowledge` CLI or a compatible OpenKnowledge MCP connection.
 
 **Install.** Add this repository as a plugin marketplace, then install the plugin:
 
@@ -58,7 +58,7 @@ On an Enterprise plan, an admin must first turn on **Allow local plugin imports*
 
 ## Other AI tools
 
-Copy `skills/openknowledge` from this repository into your tool's personal skills folder. Use the V1 `openknowledge` CLI or a compatible MCP connection. The Antigravity and Cursor plugins already include this skill.
+Copy `skills/openknowledge` from this repository into your tool's personal skills folder. Use the `openknowledge` CLI or a compatible MCP connection. The Antigravity and Cursor plugins already include this skill.
 
 For Cloud only, you can also copy `plugins/openknowledge-write-skill/skills/openknowledge-write-skill` into the same folder.
 
@@ -89,8 +89,8 @@ For Cloud only, you can also copy `plugins/openknowledge-write-skill/skills/open
 - `plugins/<name>/skills/<skill>`: optional plugins, each listed in the marketplace. `plugins/openknowledge-write-skill` holds the skill for writing Agent Skills.
 - `assets/logo.png`: the logo.
 
-For a folder that lives only on your computer, use the V1 CLI or a local MCP connection. The hosted MCP server cannot read files on your computer.
+For a folder that lives only on your computer, use the `openknowledge` CLI or a local MCP connection. The hosted MCP server cannot read files on your computer.
 
 ## Links
 
-[Website](https://openknowledge.ai) · [Support](https://github.com/inkeep/openknowledge/issues) · [Privacy Policy](https://openknowledge.ai/legal/privacy-policy)
+[Website](https://openknowledge.com) · [Support](https://github.com/inkeep/openknowledge/issues) · [Privacy Policy](https://openknowledge.com/legal/privacy-policy)
